@@ -9,8 +9,8 @@ fiende_skada = random.randint(10, 25)
 
 name = input("Vad heter laget?")
 print(f"Hej {name} välkommen till spelet Volleyboll Masters.")
-print ("Erat lag kommer att vara i en turnering, ni kommer att möta fienderna." \
-"För varje poäng ni gör eller förlorar kommer ni tappa eller behålla era hp. Det lag som först har 0 hp förlorar!")
+print ("Erat lag kommer att vara i en turnering, ni kommer att möta fienderna. " \
+" För varje poäng ni gör eller förlorar kommer ni tappa eller behålla era hp. Det lag som först har 0 hp förlorar!")
 
 print("Rules: Mer hp på serves, spike och block. Tappar hp om andra laget vinner bollen.")
 
@@ -29,7 +29,7 @@ if val == "överarms":
 else: 
     if val == "underarms":
         spelare_hp -= random.randint (5, 20)
-        print(f"fiende lag gör en spike ner i narken och vinner. Nu har {name} laget {spelare_hp} hp kvar.")
+        print(f"fiende lag gör en spike ner i marken och vinner. Nu har {name} laget {spelare_hp} hp kvar.")
 
 while True:
     print("\n1. Fortsätt spela")
@@ -42,10 +42,20 @@ while True:
         spelare_skada = random.randint(5, 20)
         fiende_skada = random.randint(10, 25)
 
-        
-        
     elif val == "2": 
         print(f"Statusen för laget {name} är {spelare_hp}, status för fiende är {fiende_hp}")
     elif val == "3": 
         print("Okej ses nästa gång.")
         break
+
+if val == "1":
+    while spelare_hp > 0 and fiende_hp > 0:
+        spelare_skada = random.randint(5, 20)
+        fiende_skada = random.randint(10, 25)
+        fiende_hp -= spelare_skada
+        spelare_hp -= fiende_skada
+        print
+
+
+
+
