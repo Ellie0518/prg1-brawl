@@ -1,10 +1,10 @@
 import random
 import time
 
-spelare_hp = 100
+spelare_hp = 150
 fiende_hp = 150
 
-spelare_skada = random.randint(5, 20)
+spelare_skada = random.randint(10, 20)
 fiende_skada = random.randint(10, 25)
 
 name = input("Vad heter laget?")
@@ -28,7 +28,7 @@ if val == "överarms":
 
 else: 
     if val == "underarms":
-        spelare_hp -= random.randint (5, 20)
+        spelare_hp -= random.randint (10, 20)
         print(f"fiende lag gör en spike ner i marken och vinner. Nu har {name} laget {spelare_hp} hp kvar.")
 
 while True:
@@ -39,23 +39,43 @@ while True:
 
     if val == "1":
         print("Vi fortsätter spelet.")
-        spelare_skada = random.randint(5, 20)
-        fiende_skada = random.randint(10, 25)
+        while spelare_hp > 0 and fiende_hp > 0:
+            spelare_skada = random.randint(10, 20)
+            fiende_skada = random.randint(10, 25)
+            fiende_hp -= spelare_skada
+            spelare_hp -= fiende_skada
+            print(f"{name} laget gör {spelare_skada} skada på fiende laget. Fiende laget har nu {fiende_hp} hp kvar.")
+            print(f"Fiende laget gör {fiende_skada} skada på {name} laget. {name} laget har nu {spelare_hp} hp kvar.")
 
+            if spelare_hp <= 0:
+                print(f"{name} laget förlorade första matchen.")
+            print("Vill du spela igen? (ja/nej)")
+            svar = input()
+            if svar == "ja":
+                spelare_hp = 150
+                fiende_hp = 150
+            print("spelet startar om, lycka till!")
+
+        else: 
+            print("Spelet avslutas")
+        exit()
+        if fiende_hp <= 0:
+            print(f"{name} laget vann första matchen.")
+        print("Vill du spela igen? (ja/nej)")
+        svar = input()
+        if svar == "ja":
+            spelare_hp = 150
+            fiende_hp = 150
+        print("spelet startar om, lycka till!")
+
+        else: 
+        print("Spelet avslutas")
+        exit()
+            
     elif val == "2": 
         print(f"Statusen för laget {name} är {spelare_hp}, status för fiende är {fiende_hp}")
+
     elif val == "3": 
         print("Okej ses nästa gång.")
-        break
-
-if val == "1":
-    while spelare_hp > 0 and fiende_hp > 0:
-        spelare_skada = random.randint(5, 20)
-        fiende_skada = random.randint(10, 25)
-        fiende_hp -= spelare_skada
-        spelare_hp -= fiende_skada
-        print
-
-
-
-
+        
+        break ()
