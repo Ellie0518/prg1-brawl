@@ -11,7 +11,7 @@ name = input("Vad heter laget?")
 print(f"Hej {name} välkommen till spelet Volleyboll Masters.")
 print ("Det lag som först har 0 hp förlorar!")
 
-print("Rules: Mer hp på serves, spike och block. Tappar hp om andra laget vinner bollen.")
+print("Tappar hp om andra laget vinner bollen.")
 
 print(f"Matchstart! {name} börjar med serven")
 val = input("Vad vill du serva?(överarms/underarms)")
@@ -42,44 +42,103 @@ while True:
             print("Vi fortsätter spelet.")
         
             while spelare_hp > 0 and fiende_hp > 0:
-                spelare_skada = random.randint(10, 20)
-                fiende_skada = random.randint(10, 25)
+                spelare_skada = random.randint(10, 25)
+                fiende_skada = random.randint(10, 20)
                 fiende_hp -= spelare_skada
                 spelare_hp -= fiende_skada
                 print(f"{name} laget gör {spelare_skada} skada på fiende laget. Fiende laget har nu {fiende_hp} hp kvar.")
                 print(f"Fiende laget gör {fiende_skada} skada på {name} laget. {name} laget har nu {spelare_hp} hp kvar.")
 
             if spelare_hp <= 0:
+
+                print("LOSE")
                 print(f"{name} laget förlorade första matchen.")
-            print("Vill du spela igen? (ja/nej)")
-            svar = input()
-            if svar == "ja":
-                spelare_hp = 150
-                fiende_hp = 150
+            
             else:
-                print("spelet startar om, lycka till!")
-                print("Spelet avslutas")
-                exit()
-            if fiende_hp <= 0:
+                fiende_hp <= 0
+
                 print(f"{name} laget vann första matchen.")
-                print("Vill du spela igen? (ja/nej)")
+            print("Vill du spela igen? (ja/nej)")
+            svar = input("Skriv ja eller nej: ")
+
 
             if svar == "ja":
                 print("spelet startar om, lycka till!")
-                while True:
-                    spelare_hp = 150
-                    fiende_hp = 150
-                    break
+            while True:
+                    print("\n1. Fortsätt spela")
+                    print("2. Visa status")
+                    print("3. Avsluta spelet")
+                    val = input("välj: ")
+
+                    if val == "1":
+                        print("Vi fortsätter spelet.")
+                        spelare_hp = 150
+                        fiende_hp = 150
+                        while spelare_hp > 0 and fiende_hp > 0:
+                            spelare_skada = random.randint(10, 25)
+                            fiende_skada = random.randint(10, 20)
+                            spelare_hp -= fiende_skada
+                            fiende_hp -= spelare_skada
+                            print(f"{name} laget gör {spelare_skada} skada på fiende")
+                            print(f"Fiende laget gör {fiende_skada} skada på {name} laget")
+
+                        if spelare_hp <= 0:
+                             
+                             print("Du förlorade mathcen..")
+                        else:
+                             print(f"{name} vann matchen!")
+                        print("Vill du spela igen? (ja/nej)")
+                        svar = input("Skriv ja eller nej: ")
+                        if svar == "ja":
+                             print("Spelet startar om, lycka till!")
+                             while True:
+                                    print("\n1. Fortsätt spela")
+                                    print("2. Visa status")
+                                    print("3. Avsluta spelet")
+                                    val = input("välj: ")
+    
+                                    if val == "1":
+                                        print("Vi fortsätter spelet.")
+                                        spelare_hp = 150
+                                        fiende_hp = 150
+                                        while spelare_hp > 0 and fiende_hp > 0:
+                                            spelare_skada = random.randint(10, 25)
+                                            fiende_skada = random.randint(10, 20)
+                                            spelare_hp -= fiende_skada
+                                            fiende_hp -= spelare_skada
+                                            print(f"{name} laget gör {spelare_skada} skada på fiende")
+                                            print(f"Fiende laget gör {fiende_skada} skada på {name} laget")
+    
+                                        if spelare_hp <= 0:
+                                            print("Du förlorade mathcen..")
+                                        else:
+                                            print(f"{name} vann matchen!")
+                                            print("Det var den sista matchen, kom tillbaka en annan gång.")
+                                    elif val == "2":
+                                         print(f"Statusen för laget {name} är {spelare_hp}, statusen för fiende är {fiende_hp}")
+                                    elif val == "3":
+                                         print("Spelet avslutas, kom tillbaka en annan gång.")
+                                         exit()
+                        else:
+                             print("Spelet avslutas, kom tillbaka en annan gång.")
+                        exit()
+                    elif val == "2":
+                         print(f"Statusen för laget {name} är {spelare_hp}, status för fiende är {fiende_hp}")
+                    elif val == "3":
+                         print("spelet avslutas")
+                    else:
+                         print("Ogiltigt svar, vänligen välj 1, 2 eller 3")
+
             else:
-                print("Spelet avslutas")
-                exit()
+                 svar == "nej"
+                 print("Spelet avslutas, tack för att du spelade.")
 
     if val == "2": 
-        print(f"Statusen för laget {name} är {spelare_hp}, status för fiende är {fiende_hp}")
+            print(f"Statusen för laget {name} är {spelare_hp}, status för fiende är {fiende_hp}")
 
     elif val == "3": 
-        print("Okej ses nästa gång.")
+            print("Okej ses nästa gång.")
     else:
-        print("Ogiltigt val, vänligen välj 1, 2 eller 3")
+            print("Ogiltigt val, vänligen välj 1, 2 eller 3")
 
     exit() 
