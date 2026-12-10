@@ -6,24 +6,7 @@
 
 ## To Do
 
-#### Krav: readme och faserna
-<!-- id: task-1793100000006-6 -->
-rubrikerna längst ner i readme.md. faser.md fylls i längs vägen och blir klar sist
-<!-- priority: high -->
-<!-- source: faser.md:1 -->
-
 ## In Progress
-
-#### Krav: kampen
-<!-- id: task-1793100000003-3 -->
-båda slår med slumpad skada tills någon har noll HP, i en while med and. En besegrad slår inte tillbaka. Vinnaren skrivs ut. Dela upp det
-- [x] se till att värdet syns så man vet hur mycket ens egna lag har och hur mycket fiende laget har.
-<!-- priority: high -->
-
-#### Krav: en for med ett syfte
-<!-- id: task-1793100000005-5 -->
-se exemplen i readme.md, eller hitta på ett eget syfte
-<!-- priority: high -->
 
 ## Done
 
@@ -43,7 +26,24 @@ namnet frågas efter, båda har HP och startvärdena syns. För stort för ett p
 <!-- priority: high -->
 <!-- source: main.py:1 -->
 
+#### Krav: en for med ett syfte
+<!-- id: task-1793100000005-5 -->
+se exemplen i readme.md, eller hitta på ett eget syfte
+<!-- priority: high -->
+
 #### Krav: ett val varje tur
 <!-- id: task-1793100000004-4 -->
 spelaren väljer varje tur, minst två alternativ som du hittar på. Kraschsäkert: katt ger en ny fråga. Dela upp det
 <!-- priority: high -->
+
+#### Krav: kampen
+<!-- id: task-1793100000003-3 -->
+båda slår med slumpad skada tills någon har noll HP, i en while med and. En besegrad slår inte tillbaka. Vinnaren skrivs ut. Dela upp det
+- [x] se till att värdet syns så man vet hur mycket ens egna lag har och hur mycket fiende laget har.
+<!-- priority: high -->
+
+#### Krav: readme och faserna
+<!-- id: task-1793100000006-6 -->
+rubrikerna längst ner i readme.md. faser.md fylls i längs vägen och blir klar sist
+<!-- priority: high -->
+<!-- source: faser.md:1 -->

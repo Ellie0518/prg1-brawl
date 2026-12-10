@@ -113,6 +113,7 @@ gjorde.
 ## Vad programmet gör
 
 Två meningar.
+Det mitt program gör är att köra ett spel där man först väljer hur man startar spelet med vinst eller förlust. Sedan kör programmet av sig själv en fight, efter den är klar så får man frågan pom att fortsätta eller avsluta. 
 
 ## Mönster jag använde
 
@@ -121,19 +122,23 @@ Ett mönster från Mönsterkortet per rad, och raden eller variabeln där det si
 ## Mina egna idéer
 
 Vilka kort hittade du på själv, och varför just de?
+Det mest har jag kommit på själv, först hur programmet ska se ut sedan börjarn med servern. Sen har ju jag gjort spelet som det är med ändringar osv. 
 
 ## AI jag använde
 
 Prompten, vad du fick och vad du ändrade. Använde du ingen AI, skriv det.
-
+Jag har gjort det mesta själv, jag tog hjälp av Ai när jag skulle göra den första listan med 1. 2. och 3. men mer än det har jag gjort det mesta själv. Jag har då snozzat så ai inte kunde ta sig in i programet medans jag programmerade och skrev rader.
 ## Det som var svårast
 
 Vilket kort tog längst tid, och hur löste du det?
+det som tog längst tid att förstå var hur jag skulle sätta in alla på rätt rad. Ifall det redan stod en else på raden högre upp behövde jag flytta på de längre ner och det hade jag större problem med.
 
 ## Om jag hade mer tid
 
 Minst en sak du skulle vilja förbättra.
+göra så man får välja ännu mer själv och utveckla programmet mer. Även göra programmet längre, fler rader så det kan fortsätta. 
 
 ## Varför `while` och inte `for` i kampen?
 
 Vad är det i _problemet_, inte i koden, som avgör valet?
+För att while så har man inte bestämt hur många loopar medan med for så har man ett antal.

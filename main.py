@@ -30,12 +30,12 @@ elif val == "underarms":
     print(f"fiende lag gör en spike ner i marken och vinner. Nu har {name} laget {spelare_hp} hp kvar.")
 
 else:
-     print("Ogiltigt val, välj av överarms eller underarms")
+     print("Ogiltigt val")
+     exit()
 
 while True:
     print("\n1. Fortsätt spela")
-    print("2. Visa status")
-    print("3. Avsluta spelet")
+    print("2. Avsluta spelet")
     val = input("välj: ")
 
     if val == "1":
@@ -57,12 +57,15 @@ while True:
             else:
                 fiende_hp <= 0
 
-                print(f"{name} laget vann första matchen.")
+                print(f"{name} VINNER FÖRSTA MATCHEN!")
             print("Vill du spela igen? (ja/nej)")
             svar = input("Skriv ja eller nej: ")
 
 
-            if svar == "ja":
+            if svar == "nej":
+                print("Spelet avslutas, ses en annan gång.")
+                exit()
+            elif svar == "ja":
                 print("spelet startar om, lycka till!")
             while True:
                     print("\n1. Fortsätt spela")
@@ -86,7 +89,7 @@ while True:
                              
                              print("Du förlorade mathcen..")
                         else:
-                             print(f"{name} vann matchen!")
+                             print(f"{name} VANN MATCHEN!")
                         print("Vill du spela igen? (ja/nej)")
                         svar = input("Skriv ja eller nej: ")
                         if svar == "ja":
@@ -112,33 +115,36 @@ while True:
                                         if spelare_hp <= 0:
                                             print("Du förlorade mathcen..")
                                         else:
-                                            print(f"{name} vann matchen!")
+                                            print(f"{name} VANN MATCHEN!")
                                             print("Det var den sista matchen, kom tillbaka en annan gång.")
+                                            exit()
                                     elif val == "2":
                                          print(f"Statusen för laget {name} är {spelare_hp}, statusen för fiende är {fiende_hp}")
                                     elif val == "3":
                                          print("Spelet avslutas, kom tillbaka en annan gång.")
                                          exit()
+                                    else:
+                                         print("Ogiltigt svar, vänligen välj 1, 2 eller 3")
                         else:
                              print("Spelet avslutas, kom tillbaka en annan gång.")
                         exit()
                     elif val == "2":
                          print(f"Statusen för laget {name} är {spelare_hp}, status för fiende är {fiende_hp}")
                     elif val == "3":
-                         print("spelet avslutas")
+                         print("Spelet avslutas, kom tillbaka en annan gång.")
+                         exit()
                     else:
                          print("Ogiltigt svar, vänligen välj 1, 2 eller 3")
 
             else:
                  svar == "nej"
                  print("Spelet avslutas, tack för att du spelade.")
+                 exit()
 
-    if val == "2": 
-            print(f"Statusen för laget {name} är {spelare_hp}, status för fiende är {fiende_hp}")
-
-    elif val == "3": 
+    elif val == "2": 
             print("Okej ses nästa gång.")
     else:
-            print("Ogiltigt val, vänligen välj 1, 2 eller 3")
+            print("Ogiltigt val")
+            exit()
 
     exit() 
